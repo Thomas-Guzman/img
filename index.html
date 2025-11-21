@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi Proyecto — Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      :root{
+        --brand-blue: #0b5ed7; 
+        --brand-yellow: #ffd400; 
+        --brand-red: #d63333; 
+        --muted: #6c757d;
+      }
+
+      html { scroll-behavior: smooth; }
+      body { background: #f8f9fa; color: #212529; }
+      .nav-section { display: none; }
+      .nav-section.active { display: block; }
+
+    
+      .navbar { background-color: var(--brand-blue) !important; }
+      .navbar .navbar-brand, .navbar .nav-link { color: #fff !important; }
+      .navbar .nav-link.active { font-weight: 600; border-bottom: 3px solid var(--brand-yellow); }
+
+      
+      .btn-primary { background-color: var(--brand-blue); border-color: var(--brand-blue); }
+      .btn-primary:hover { background-color: #094bb0; border-color: #094bb0; }
+      .btn-accent { background: var(--brand-yellow); color: #000; border: 1px solid rgba(0,0,0,0.08); }
+
+      
+      .card { border: 1px solid rgba(0,0,0,0.05); }
+      .card .card-title { color: var(--brand-red); }
+
+      
+      .carousel-container { max-width: 600px; margin: 24px auto; }
+      .carousel-item img { height: 400px; object-fit: cover; border-radius: 8px; }
+      @media (max-width: 768px) { .carousel-item img { height: 220px; } }
+
+      
+      .gallery-img { height: 200px; width: 200px; object-fit: cover; border-radius: 10px; }
+
+      
+      .project-list .list-group-item { display: flex; justify-content: space-between; align-items: center; }
+      .project-meta { color: var(--muted); font-size: 0.9rem; }
+
+      
+      .hero { padding: 48px 0; background: linear-gradient(90deg, rgba(11,94,215,0.06), rgba(255,212,0,0.03)); border-bottom: 1px solid rgba(0,0,0,0.04); }
+      .hero .btn-cta { background: var(--brand-yellow); color: #000; border: none; }
+    </style>
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#" onclick="showSection('inicio'); return false;">TECHCOL</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#" onclick="showSection('inicio'); return false;">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" onclick="showSection('projectes'); return false;">Projectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" onclick="showSection('contacte'); return false;">Contactos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+    <section id="inicio" class="nav-section active">
+      <div class="container">
+        <div class="row align-items-center py-5">
+          <div class="col-lg-6">
+            <h1 class="display-5">Soluciones tecnológicas a tu medida</h1>
+            <p class="lead">En TECHCOL diseñamos, desarrollamos y desplegamos aplicaciones y soluciones de infraestructura pensadas para tu negocio. Nos enfocamos en resultados prácticos y en ofrecer valor medible desde la primera etapa del proyecto.</p>
+
+            <div class="d-flex gap-2 mt-4">
+              <a href="#services" class="btn btn-cta btn-lg" onclick="showSection('projectes'); return false;">Nuestros Servicios</a>
+              <a href="#contacte" class="btn btn-outline-primary btn-lg" onclick="showSection('contacte'); return false;">Contáctanos</a>
+            </div>
+
+            <ul class="list-unstyled mt-4">
+              <li><strong class="text-primary">Atención rápida</strong> — implementación en plazos realistas.</li>
+              <li><strong class="text-warning">Precios competitivos</strong> — opciones para pymes y empresas.</li>
+              <li><strong class="text-danger">Soporte continuo</strong> — mantenimiento y mejoras tras la entrega.</li>
+            </ul>
+
+            <hr>
+
+            <h5>¿Qué ofrecemos?</h5>
+            <div class="row g-3 mt-2">
+              <div class="col-12 col-md-6">
+                <div class="d-flex">
+                  <div class="me-3" style="font-size: 1.6rem;">⚙️</div>
+                  <div>
+                    <strong>Desarrollo a medida</strong>
+                    <div class="text-muted">Aplicaciones web y móviles alineadas con tus procesos.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="d-flex">
+                  <div class="me-3" style="font-size: 1.6rem;">☁️</div>
+                  <div>
+                    <strong>Infraestructura y DevOps</strong>
+                    <div class="text-muted">Despliegues fiables, escalables y automatizados en la nube.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="d-flex">
+                  <div class="me-3" style="font-size: 1.6rem;">🔒</div>
+                  <div>
+                    <strong>Ciberseguridad</strong>
+                    <div class="text-muted">Evaluaciones, hardening y prácticas seguras en todo el ciclo.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="d-flex">
+                  <div class="me-3" style="font-size: 1.6rem;">📈</div>
+                  <div>
+                    <strong>Análisis de datos</strong>
+                    <div class="text-muted">Dashboards y métricas que te ayudan a tomar mejores decisiones.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 text-center">
+            <img src="img/postertechcol.png" alt="banner" class="img-fluid rounded shadow-sm">
+          </div>
+        </div>
+
+        <div class="row text-center mt-4">
+          <div class="col-12">
+            <h4>Resultados que importan</h4>
+            <p class="text-muted">Algunos números representativos de proyectos recientes.</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="p-3">
+              <h2 class="mb-0">+120</h2>
+              <div class="text-muted small">Proyectos entregados</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="p-3">
+              <h2 class="mb-0">98%</h2>
+              <div class="text-muted small">Satisfacción del cliente</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="p-3">
+              <h2 class="mb-0">24/7</h2>
+              <div class="text-muted small">Soporte y monitorización</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="p-3">
+              <h2 class="mb-0">5+</h2>
+              <div class="text-muted small">Años promedio por equipo</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-4">
+          <div class="col-md-8">
+            <div class="card border-0 shadow-sm">
+              <div class="card-body">
+                <blockquote class="blockquote mb-0">
+                  <p>"TECHCOL nos ayudó a reducir el tiempo de entrega de nuevas funcionalidades en un 40% y mejoró la estabilidad de la plataforma. Atención cercana y entrega puntual."</p>
+                  <footer class="blockquote-footer">Cliente satisfecho — <cite 
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="projectes" class="nav-section">
+      <div class="container my-5">
+        <h1>Mis Proyectos</h1>
+        <p class="lead">A continuación se presentan los proyectos en los que he trabajado. Puedes usar la lista para añadir, editar o eliminar entradas; el formulario de la derecha te permite añadir proyectos rápidamente.</p>
+
+    
+        <div class="row mt-4">
+          <div class="col-lg-6 project-list">
+            <h4>Lista de Proyectos</h4>
+            <ul id="projectList" class="list-group mb-3">
+              <li class="list-group-item">Proyecto ejemplo 1 <span class="project-meta">(HTML, CSS)</span></li>
+              <li class="list-group-item">Proyecto ejemplo 2 <span class="project-meta">(JavaScript, Node)</span></li>
+            </ul>
+            <div class="d-flex gap-2">
+              <button id="removeLast" class="btn btn-outline-danger">Eliminar último</button>
+              <button id="clearList" class="btn btn-outline-secondary">Limpiar lista</button>
+            </div>
+            <p class="form-text mt-3">Sugerencia: usa el formulario a la derecha para añadir nuevos proyectos. Los elementos añadidos aparecen en esta lista y sirven como plantilla que puedes editar más adelante.</p>
+          </div>
+
+          <div class="col-lg-6">
+            <h4>Añadir nuevo proyecto</h4>
+            <form id="addProjectForm" class="mb-3">
+              <div class="mb-2">
+                <label for="projTitle" class="form-label">Título del proyecto</label>
+                <input id="projTitle" class="form-control" placeholder="Ej: Tienda online" required>
+              </div>
+              <div class="mb-2">
+                <label for="projTech" class="form-label">Tecnologías (separadas por comas)</label>
+                <input id="projTech" class="form-control" placeholder="Ej: React, Node, MongoDB">
+              </div>
+              <div class="mb-3">
+                <label for="projDesc" class="form-label">Descripción</label>
+                <textarea id="projDesc" class="form-control" rows="3" placeholder="Descripción corta..."></textarea>
+              </div>
+              <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Agregar</button>
+                <button type="reset" class="btn btn-accent">Limpiar</button>
+              </div>
+            </form>
+            <div id="addHelp" class="form-text">Los proyectos añadidos se mostrarán en la lista inmediatamente y puedes exportar o copiar el contenido más tarde.</div>
+          </div>
+        </div>
+
+        <div class="row mt-4 g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow">
+              <div class="card-body">
+                <h5 class="card-title">Proyecto 1: Sitio Web</h5>
+                <p class="card-text">Desarrollo de un sitio web responsivo con HTML, CSS y Bootstrap. Incluye navegación dinámica y formularios interactivos.</p>
+                <p><strong>Tecnologías:</strong> HTML5, CSS3, Bootstrap 5, JavaScript</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow">
+              <div class="card-body">
+                <h5 class="card-title">Proyecto 2: Aplicación Web</h5>
+                <p class="card-text">Aplicación web completa con backend y frontend. Sistema de gestión de datos con base de datos.</p>
+                <p><strong>Tecnologías:</strong> JavaScript, Node.js, Express, MongoDB</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow">
+              <div class="card-body">
+                <h5 class="card-title">Proyecto 3: E-Commerce</h5>
+                <p class="card-text">Plataforma de tienda en línea con carrito de compras, pagos y gestión de inventario.</p>
+                <p><strong>Tecnologías:</strong> React, Node.js, Stripe API</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow">
+              <div class="card-body">
+                <h5 class="card-title">Proyecto 4: App Móvil</h5>
+                <p class="card-text">Aplicación móvil nativa con interfaz intuitiva y funcionalidades avanzadas.</p>
+                <p><strong>Tecnologías:</strong> React Native, Firebase</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow">
+              <div class="card-body">
+                <h5 class="card-title">Proyecto 5: Dashboard</h5>
+                <p class="card-text">Panel de control con gráficos en tiempo real y análisis de datos.</p>
+                <p><strong>Tecnologías:</strong> Vue.js, Chart.js, API REST</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow">
+              <div class="card-body">
+                <h5 class="card-title">Proyecto 6: Sistema CRM</h5>
+                <p class="card-text">Sistema de gestión de relaciones con clientes con automatización de procesos.</p>
+                <p><strong>Tecnologías:</strong> Python, Django, PostgreSQL</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <button onclick="showSection('contacte')" class="btn btn-primary btn-lg">¿Interesado? Contáctame</button>
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="contacte" class="nav-section">
+      <div class="container my-5">
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <h1 class="text-center mb-4">Contacta Conmigo</h1>
+            <p class="text-center lead mb-5">Estoy disponible para proyectos, consultas o simplemente para charlar. ¡No dudes en ponerte en contacto!</p>
+
+            <div class="row mb-5">
+              <div class="col-md-6">
+                <div class="card text-center shadow">
+                  <div class="card-body">
+                    <h5 class="card-title">📧 Email</h5>
+                    <p class="card-text">
+                      <a href="mailto:contacto@miproyecto.com" class="text-decoration-none">samuel.vahos@barresiones.cat
+                      </a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card text-center shadow">
+                  <div class="card-body">
+                    <h5 class="card-title">📱 Teléfono</h5>
+                    <p class="card-text">
+                      <a href="tel:+34123456789" class="text-decoration-none">+34 633 78 85 01</a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card shadow-lg p-5">
+              <h2 class="mb-4">Formulario de Contacto</h2>
+              <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input type="text" class="form-control" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="email" class="form-label">Correo Electrónico</label>
+                  <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="telefono" class="form-label">Teléfono (Opcional)</label>
+                  <input type="tel" class="form-control" id="telefono" name="telefono">
+                </div>
+
+                <div class="mb-3">
+                  <label for="asunto" class="form-label">Asunto</label>
+                  <input type="text" class="form-control" id="asunto" name="asunto" required>
+                </div>
+
+                <div class="mb-4">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" name="mensaje" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg w-100">Enviar Mensaje</button>
+              </form>
+            </div>
+
+    
+
+
+            <div class="mt-5 text-center">
+              <h3>Sígueme en Redes Sociales</h3>
+              <div class="mt-3">
+                <a href="#" class="btn btn-outline-primary btn-sm mx-2">LinkedIn</a>
+                <a href="#" class="btn btn-outline-dark btn-sm mx-2">GitHub</a>
+                <a href="#" class="btn btn-outline-info btn-sm mx-2">Twitter</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-light py-5 mt-5">
+      <div class="container">
+        <h2 class="text-center mb-5">CEO</h2>
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-md-5">
+            <div class="card shadow-lg h-100">
+              <div class="text-center pt-3">
+                <img src="img/CEOTHOMAS.jpg" style="height: 200px; width: 200px; object-fit: cover; border-radius: 10px;">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">Thomas Guzman</h5>
+                <p class="card-text">
+Es especializado en desarrollo de aplicaciones web ha participado en desarrollo de aplicaciones de reserva durante 3 años,plataformas como,gimnasios,salones de bellezas,clínicas,apuestas deportivas
+y los últimos 4 años se ha dedicado a la organización de espacios tecnológicos con su empresa TECHCOL
+</p>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-md-5">
+            <div class="card shadow-lg h-100">
+              <div class="text-center pt-3">
+                <img src="img/ceosamuel.jpeg" style="height: 200px; width: 200px; object-fit: cover; border-radius: 10px;">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">Samuel Vahos</h5>
+                <p class="card-text">Es un ingeniero en sistemas con más de 5 años de experiencia de ciberseguridad y software, actualmente llega como CEO su empresa de organización y gestión de equipos en su empresa TECHNOL.
+</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+      <p>&copy; 2025 TECHCOL</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+  
+    <script>
+      function showSection(sectionId) {
+        
+        const sections = document.querySelectorAll('.nav-section');
+        sections.forEach(section => {
+          section.classList.remove('active');
+        });
+
+        
+        const selectedSection = document.getElementById(sectionId);
+        if (selectedSection) {
+          selectedSection.classList.add('active');
+        }
+
+      
+        const navLinks = document.querySelectorAll('.navbar .nav-link');
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+        });
+
+        
+        const activeLink = document.querySelector(`.navbar a[onclick="showSection('${sectionId}'); return false;"]`);
+        if (activeLink) {
+          activeLink.classList.add('active');
+        }
+
+      
+        window.scrollTo(0, 0);
+      }
+
+    
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, function (s) {
+          return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]);
+        });
+      }
+
+      
+      document.addEventListener('DOMContentLoaded', () => {
+        const list = document.getElementById('projectList');
+        const form = document.getElementById('addProjectForm');
+        const removeBtn = document.getElementById('removeLast');
+        const clearBtn = document.getElementById('clearList');
+
+        if (form) {
+          form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const title = document.getElementById('projTitle').value.trim();
+            const tech = document.getElementById('projTech').value.trim();
+            const desc = document.getElementById('projDesc').value.trim();
+            if (!title) {
+              alert('Por favor ingresa el título del proyecto.');
+              return;
+            }
+            const li = document.createElement('li');
+            li.className = 'list-group-item';
+            li.innerHTML = `<div><strong>${escapeHtml(title)}</strong><div class="project-meta">${escapeHtml(tech)}</div><div class="project-meta">${escapeHtml(desc)}</div></div>`;
+            list.appendChild(li);
+            form.reset();
+          });
+        }
+
+        if (removeBtn) {
+          removeBtn.addEventListener('click', () => {
+            if (list.lastElementChild) list.removeChild(list.lastElementChild);
+          });
+        }
+
+        if (clearBtn) {
+          clearBtn.addEventListener('click', () => {
+            if (confirm('¿Seguro que quieres limpiar toda la lista de proyectos?')) list.innerHTML = '';
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
